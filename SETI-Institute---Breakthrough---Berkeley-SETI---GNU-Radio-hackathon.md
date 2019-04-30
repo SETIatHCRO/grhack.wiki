@@ -1,6 +1,7 @@
 **NB - The hackathon is now at capacity. Only those whose registration has been confirmed may attend**
 
-Program:
+# Program
+
 Monday May 13:
 Evening - Arrive at Hat Creek Radio Observatory. Welcome barbecue.
 
@@ -16,7 +17,7 @@ Most participants will be working regular daytime hours during the hackathon; yo
 
 Event Address: Hat Creek Radio Observatory, Hat Creek, CA 96040
 
-Practical notes:
+# Practical notes
 
 Fires / smoking:
 * Absolutely NO outdoor fires!
