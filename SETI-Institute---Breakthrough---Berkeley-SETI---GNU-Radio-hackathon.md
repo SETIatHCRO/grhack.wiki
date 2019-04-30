@@ -25,10 +25,11 @@ Fires / smoking:
 * BBQ’s are okay if kept away from combustible materials (example: place them on the concrete patio(s) or on pavement.
 * If you smoke, please be considerate of other attendees. Smoking is permitted outdoors away from doors or windows. Please do not discard cigarette butts, cigars, etc. on the ground (due to the high risk of fire); use ash trays.
 
-Radio frequency interference:
+Radio frequency interference / internet:
 * Cellphones must be turned off onsite. Aside from interfering with the observations, in some cases they could damage equipment. You should plan to rely on internet telephony for any calls / voicemails.
 * Similarly, wifi will not be available, so please make sure you have the correct adapters for wired internet, and ideally bring a nice long ethernet cable too.
 * You're welcome to bring small switches or hubs.
+* Total bandwidth to the site is 100 Mbps up / down. Please be considerate in terms of large uploads and downloads.
 
 What else to bring:
 * Dress code is casual and comfortable. Bring layers. Daytime highs will probably be high 70s, nighttime lows low 50s. Bring sunscreen. Closed-toed shoes are advised for outdoor areas.
