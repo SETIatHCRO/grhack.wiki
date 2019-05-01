@@ -3,7 +3,7 @@
 # Program
 
 Monday May 13:
-Evening - Arrive at Hat Creek Radio Observatory. Welcome barbecue.
+Evening - Arrive at Hat Creek Radio Observatory (any time after 3pm). 7pm: Welcome barbecue.
 
 Tuesday May 14: 
 Morning - Tour of the antennas, control room, correlator / beamformer / server room. Introductory talks on the array, radio astronomy, and SETI basics.
