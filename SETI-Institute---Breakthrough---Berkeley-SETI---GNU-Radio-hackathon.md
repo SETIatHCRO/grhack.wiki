@@ -27,8 +27,9 @@ Fires / smoking:
 
 Radio frequency interference / internet:
 * Cellphones must be turned off onsite. Aside from interfering with the observations, in some cases they could damage equipment. You should plan to rely on internet telephony for any calls / voicemails.
-* Similarly, wifi will not be available, so please make sure you have the correct adapters for wired internet, and ideally bring a nice long ethernet cable too.
+* Similarly, wifi will not be available, so **please make sure you have the correct adapters for wired internet**, and ideally bring a nice long ethernet cable too.
 * You're welcome to bring small switches or hubs.
+* There should be plenty of places to plug in to mains power but feel free to bring a power strip too
 * Total bandwidth to the site is 100 Mbps up / down. Please be considerate in terms of large uploads and downloads.
 
 What else to bring:
