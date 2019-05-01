@@ -11,7 +11,7 @@ Afternoon - Brainstorming. Split into teams.
 
 Wednesday May 15 & Thursday May 16: Hands-on hackathon.
 
-Thursday May 16 evening / Friday May 17 morning: Participants depart. Optional hike in nearby Lassen National Park.
+Thursday May 16 evening / Friday May 17 morning: Participants depart. Optional (self-organized) hike in nearby Lassen National Park.
 
 Most participants will be working regular daytime hours during the hackathon; you're not expected to work late into the night (although internet and office space will be available 24/7).
 
