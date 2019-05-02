@@ -26,8 +26,9 @@ Fires / smoking:
 * If you smoke, please be considerate of other attendees. Smoking is permitted outdoors away from doors or windows. Please do not discard cigarette butts, cigars, etc. on the ground (due to the high risk of fire); use ash trays.
 
 Radio frequency interference / internet:
-* Cellphones must be turned off onsite. Aside from interfering with the observations, in some cases they could damage equipment. You should plan to rely on internet telephony for any calls / voicemails.
+* Cellphones must be turned off onsite or have all radios (mobile, wifi, bluetooth) disabled. Aside from interfering with the observations, in some cases they could damage equipment. You should plan to rely on internet telephony for any calls / voicemails.
 * Similarly, wifi will not be available, so **please make sure you have the correct adapters for wired internet**, and ideally bring a nice long ethernet cable too.
+* The fewer transmitters the better; please consider bringing wired headphones, pointing devices, etc. instead of bluetooth.
 * You're welcome to bring small switches or hubs.
 * There should be plenty of places to plug in to mains power but feel free to bring a power strip too
 * Total bandwidth to the site is 100 Mbps up / down. Please be considerate in terms of large uploads and downloads.
