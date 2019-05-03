@@ -1,4 +1,4 @@
-**NB - The hackathon is now at capacity! Only those whose registration has been confirmed may attend. **
+**NB - The hackathon is now at capacity! Only those whose registration has been confirmed may attend.**
 
 # Location
 
