@@ -1,21 +1,36 @@
-**NB - The hackathon is now at capacity. Only those whose registration has been confirmed may attend**
+**NB - The hackathon is now at capacity! Only those whose registration has been confirmed may attend. **
+
+# Location
+
+Hat Creek Radio Observatory, Hat Creek, CA 96040
+
+https://goo.gl/maps/ziXEwQ7aHqQPbNgu6
 
 # Program
 
 Monday May 13:
-Evening - Arrive at Hat Creek Radio Observatory (any time after 3pm). 7pm: Welcome barbecue.
+ * Evening - Arrive at Hat Creek Radio Observatory (any time after 3pm). 
+ * 7pm: Welcome barbecue.
 
 Tuesday May 14: 
-Morning - Tour of the antennas, control room, correlator / beamformer / server room. Introductory talks on the array, radio astronomy, and SETI basics.
-Afternoon - Brainstorming. Split into teams.
+ * Morning - Tour of the antennas, control room, correlator / beamformer / server room. Introductory talks on the array, radio astronomy, and SETI basics.
+ * Late Morning / Early Afternoon - Brainstorming, split into working groups
+ * Afternoon - Hack!
 
-Wednesday May 15 & Thursday May 16: Hands-on hackathon.
+Wednesday May 15 & Thursday May 16: 
+ * Hands-on hackathon.
 
-Thursday May 16 evening / Friday May 17 morning: Participants depart. Optional (self-organized) hike in nearby Lassen National Park.
+Thursday May 16 evening / Friday May 17 morning: 
+ * Participants depart. 
+ * Optional (self-organized) hike in nearby Lassen National Park on Friday.
 
-Most participants will be working regular daytime hours during the hackathon; you're not expected to work late into the night (although internet and office space will be available 24/7).
+Most participants will be working regular daytime hours during the hackathon; our goal is for you to be able to work whatever hours are most effective for you! Internet and office space will be available 24/7.
 
-Event Address: Hat Creek Radio Observatory, Hat Creek, CA 96040
+# Hackathon Planning
+
+ * The start of the hackathon will entail some organization efforts to identify working topics and the teams interested in them.
+ * At the end of each day, a short seminar session will be held where teams can give lightning talks on what they have discussed and/or built.
+ * Before the hackathon ends, teams should plan for how development will continue once everyone leaves.
 
 # Practical notes
 
@@ -35,5 +50,6 @@ Radio frequency interference / internet:
 
 What else to bring:
 * Dress code is casual and comfortable. Bring layers. Daytime highs will probably be high 70s, nighttime lows low 50s. Bring sunscreen. Closed-toed shoes are advised for outdoor areas.
+* Closed-toe shoes are **highly** recommended for outdoor areas.
 * You're welcome to bring your own SDR hardware, and feel free to pack some SMA connectors, adapters, etc. We'll also make some available. 
-* We'll provide food (breakfast and lunch fixings, and evening meals) and some snacks, but you're also welcome to bring snacks, beverages, or more substantial food if you prefer. Kitchen facilities are available along with a couple of bbq grills. If you consume alcohol please do so in moderation.
+* We'll provide food (breakfast and lunch fixings, and evening meals) and some snacks, but you're also welcome to bring snacks, beverages, or more substantial food if you prefer. Kitchen facilities are available along with a couple of BBQ grills. If you bring / consume alcohol please do so responsibly.
