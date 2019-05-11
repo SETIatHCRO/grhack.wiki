@@ -53,3 +53,7 @@ What else to bring:
 * Closed-toe shoes are **highly** recommended for outdoor areas.
 * You're welcome to bring your own SDR hardware, and feel free to pack some SMA connectors, adapters, etc. We'll also make some available. 
 * We'll provide food (breakfast and lunch fixings, and evening meals) and some snacks, but you're also welcome to bring snacks, beverages, or more substantial food if you prefer. Kitchen facilities are available along with a couple of BBQ grills. If you bring / consume alcohol please do so responsibly.
+
+# Code of Conduct
+
+Attendees are required to behave professionally and to follow the code of conduct outlined at [https://makingcontact2018.com/code-of-conduct/](https://makingcontact2018.com/code-of-conduct/). Please speak to Steve Croft or Ben Hilburn to address any concerns.
