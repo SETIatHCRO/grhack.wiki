@@ -13,7 +13,7 @@ Monday May 13:
  * 7pm: Welcome barbecue.
 
 Tuesday May 14: 
- * Morning - Tour of the antennas, control room, correlator / beamformer / server room. Introductory talks on the array, radio astronomy, and SETI basics.
+ * 10am - noon - Introductory talks on the array and SETI basics. Tour of the antennas, control room, correlator / beamformer / server room. 
  * Late Morning / Early Afternoon - Brainstorming, split into working groups
  * Afternoon - Hack!
 
@@ -49,7 +49,7 @@ Radio frequency interference / internet:
 * Total bandwidth to the site is 100 Mbps up / down. Please be considerate in terms of large uploads and download. Please plan ahead and arrive with major downloads already complete if you know they are needed.
 
 What else to bring:
-* Dress code is casual and comfortable. Bring layers. Daytime highs will probably be high 70s, nighttime lows low 50s. Bring sunscreen. Closed-toed shoes are advised for outdoor areas.
+* Dress code is casual and comfortable. Bring layers. Daytime highs will probably be high 70s, nighttime lows low 50s. Bring sunscreen and mosquito repellent. Closed-toed shoes are advised for outdoor areas.
 * Closed-toe shoes are **highly** recommended for outdoor areas.
 * You're welcome to bring your own SDR hardware, and feel free to pack some SMA connectors, adapters, etc. We'll also make some available. 
 * We'll provide food (breakfast and lunch fixings, and evening meals) and some snacks, but you're also welcome to bring snacks, beverages, or more substantial food if you prefer. Kitchen facilities are available along with a couple of BBQ grills. If you bring / consume alcohol please do so responsibly.
