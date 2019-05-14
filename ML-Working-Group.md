@@ -11,7 +11,7 @@ We expect [technosignatures](https://en.wikipedia.org/wiki/Technosignature) to h
 # Proposed ML Pipeline
 #### Stage 0 Data Reduction
 FFT, threshold based on power => classify as HAS_POWER or NOISE. if HAS_POWER send to Stage 1
-#### Stage 1 Anomaly Detector
+#### Stage 1 Anomaly Classifier
 Small neural net => classify as  ABNORMAL or TYPICAL. if ABNORMAL send to Stage 2
 #### Stage 2 Isolate signals
 Network to draw boxes around signals => frequency shifts => Filter  => Downsample => send to Stage 3
