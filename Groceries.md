@@ -4,5 +4,5 @@ Please place requests for extra grocery items here, along with your name and loc
 * Soy milk, black tea bags - Derek Kozel - Main Lab
 * Dairy milk - Chris Kuthe - Hat Creek House
 * Diet Coke/Coke Zero - Dave MacMahon - Main Lab
-* Coca Cola, diet coke - Katie Frey - Dorm
+* Coca Cola, diet coke, juice (i saw some frozen juice in the conference fridge...) - Katie Frey - Dorm
 * Veggie platter? (celery, carrots, that sort of thing) - Daina Bouquin - Dorm
