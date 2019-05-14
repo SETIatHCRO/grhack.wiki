@@ -23,4 +23,6 @@ Feel free to add your project idea to the list below.  This is a brainstorming w
 
 * GNU Radio based mosquito detection and elimination device
 
+* Automated interferer detection to fire nerf missiles at jerks who don't turn off their cell phones at radio telescope sites.
+
 * Your crazy^H^H^H^H^Hgreat project idea here...
