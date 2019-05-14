@@ -12,11 +12,11 @@ Thanks to Derek Kozel for recording all this...
 * Martin Braun - National Instruments, GNU Radio - GR-ATA
 * Ian Buckley - Apple - HW DSP, FPGA
 * Jared Boone - SharedBrain - DSP, embedded, HW, GNU Radio
-* Daniel Chick - Postdoc BL - signal detection/classification
+* Daniel Czech - Postdoc BL - signal detection/classification
 * Jerry - Berkeley SETI - Machine learning
 * Tim O'Shea - VT, DeepSig - ML signal detection
 * Nathan West - DeepSig - gr-ata, SigMF
-* Dave - UCB - Telescope support, filereader for ATA files
+* Dave MacMahon - UCB - Telescope support, filereader for ATA files
 * Daine Bokelen - Harvard astrophysics library - archiving digital artifacts, metadata
 * Mike P - Cybersecurity - GR, throughput, GPU/CPU, space-based comms
 * Chris Kuethe - PyBombs, Packaging, satcom, distributed SDR
