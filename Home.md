@@ -1,1 +1,7 @@
-Welcome to the grhack wiki!
+# Welcome to the grhack wiki!
+
+This is the place to be for information related to the 2019 GNU Radio Hackathon at the Allen Telescope Array.  If what you seek is not here, feel free to add it!
+
+* [[GNU Radio Hackathon Program|GRHackProgram]]
+
+* [[Project Ideas|ProjectIdeas]]
