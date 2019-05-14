@@ -8,21 +8,14 @@ We are only interested in extra-terrestrial signals. Terrestrial interferers sho
 We expect [technosignatures](https://en.wikipedia.org/wiki/Technosignature) to have very low doppler (how low) that should differentiate them from interferes.
 #### "Narrow" Bandwidth
 
-# Proposed Pipeline
-#### Machine learning pipline:
-Stage 0: Data reduction:
-  * FFT, threshold based on power -> classify as HAS_POWER or NOISE   
-     * if HAS_POWER  
-       * send to Stage 1
-
-Stage 1: Anomaly detector  
-   * Small neural net -> classify as  ABNORMAL or TYPICAL  
-     * if ABNORMAL  
-       * send to Stage 2  
-  
-Stage 2: Isolate signals  
-   * Network to draw boxes around signals -> frequency shifts -> Filter -> Downsample -> sent to Stage 3  
-
-Stage 3: Classifier  
-   * Classify signals as SOLAR or EXTRASOLAR  
+# Proposed ML Pipeline
+#### Stage 0 Data Reduction
+FFT, threshold based on power => classify as HAS_POWER or NOISE. if HAS_POWER send to Stage 1
+#### Stage 1 Anomaly Detector
+Small neural net => classify as  ABNORMAL or TYPICAL. if ABNORMAL send to Stage 2
+#### Stage 2 Isolate signals
+Network to draw boxes around signals => frequency shifts => Filter  => Downsample => send to Stage 3
+#### Stage 3 Terrestrial Classifier
+Classify signals as being from WITHIN THE SOLAR SYSTEM or EXTRASOLAR
 # Proposed Experiments
+For each of the following experiments, we plan on using 4 different antennas recorded on a X310 w/dual twinrx daughterboards.  
