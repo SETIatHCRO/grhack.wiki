@@ -21,4 +21,6 @@ Feel free to add your project idea to the list below.  This is a brainstorming w
 
 * GNU Radio sniffer for WiFi/Bluetooth/Cellular/etc.
 
+* GNU Radio based mosquito detection and elimination device
+
 * Your crazy^H^H^H^H^Hgreat project idea here...
