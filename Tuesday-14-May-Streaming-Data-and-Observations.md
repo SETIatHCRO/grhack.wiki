@@ -13,6 +13,7 @@
 
 
 **Observing Cycles every hour**
+Time logs show that changing sources takes about 90 seconds. Changing sources *and* tuning takes about 150 seconds, e.g., data for 0329+54 are good at about XX:12:30.
 
 | Time   |      Source      |  Center Tuning Frequency |
 |----------|:-------------:|------:|
