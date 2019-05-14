@@ -15,6 +15,8 @@ Feel free to add your project idea to the list below.  This is a brainstorming w
 
 * Use lightning detection data to train ML how to detect lightning in waterfall plots
 
-* GUPPI RAW file reader for GNU Radio software
+* GUPPI RAW file reader for GNU Radio software (GRGR?)
+
+* Package GNU Radio tools such that a high school teacher could install with a single click on Mac or Windows
 
 * Your crazy^H^H^H^H^Hgreat project idea here...
