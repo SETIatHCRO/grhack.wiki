@@ -9,15 +9,15 @@ We expect [technosignatures](https://en.wikipedia.org/wiki/Technosignature) to h
 # Proposed Pipeline
 #### Machine learning pipline:
 Stage 0: Data reduction:  
-    FFT, threshold based on power => classify as HAS_POWER or NOISE
-    if HAS_POWER  
-        send to Stage 1  
+   * FFT, threshold based on power => classify as HAS_POWER or NOISE
+   * if HAS_POWER  
+   *     send to Stage 1  
 Stage 1: Anomaly detector  
-    Small neural net => classify as  ABNORMAL or TYPICAL  
-        if ABNORMAL  
-            send to Stage 2  
+   * Small neural net => classify as  ABNORMAL or TYPICAL  
+   *     if ABNORMAL  
+   *         send to Stage 2  
 Stage 2: Isolate signals  
-    Network to draw boxes around signals => frequency shifts => Filter => Downsample => sent to Stage 3  
+   * Network to draw boxes around signals => frequency shifts => Filter => Downsample => sent to Stage 3  
 Stage 3: Classifier  
-    Classify signals as SOLAR or EXTRASOLAR  
+   * Classify signals as SOLAR or EXTRASOLAR  
 # Proposed Experiments
