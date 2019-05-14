@@ -13,3 +13,5 @@ This is the place to be for information related to the 2019 GNU Radio Hackathon 
 * [[Tuesday 14 May Streaming Data and Observations| Tuesday 14 May Streaming Data and Observations]]
 
 * [[Reading List|Reading-list]]
+
+* [Shared photo album](https://photos.app.goo.gl/YNXh49U5HnjV99WQ6)
