@@ -19,4 +19,6 @@ Feel free to add your project idea to the list below.  This is a brainstorming w
 
 * Package GNU Radio tools such that a high school teacher could install with a single click on Mac or Windows
 
+* GNU Radio sniffer for WiFi/Bluetooth/Cellular/etc...
+
 * Your crazy^H^H^H^H^Hgreat project idea here...
