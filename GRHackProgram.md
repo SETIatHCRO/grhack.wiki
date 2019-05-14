@@ -20,7 +20,3 @@
 ## 2019-05-17 Friday
 
     Open/Depart
-
-## 2019-05-18 Saturday
-
-    Depart
