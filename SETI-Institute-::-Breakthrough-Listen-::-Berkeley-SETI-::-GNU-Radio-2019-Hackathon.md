@@ -13,16 +13,27 @@ Monday May 13:
  * 7pm: Welcome barbecue.
 
 Tuesday May 14: 
- * 10am - noon - Introductory talks on the array and SETI basics. Tour of the antennas, control room, correlator / beamformer / server room. 
- * Late Morning / Early Afternoon - Brainstorming, split into working groups
- * Afternoon - Hack!
+10:00 Andrew: Welcome from SI / BL / SRI, collaboration between radio community and SETI
+10:05 Ben: Welcome from GR / DeepSig
+10:10 Billy: signal path, downconversion, signal transport, point antennas, info about plugging SDRs into the array and doing an experiment
+10:30 Jack: what we've been doing with FPGA boards and new systems
+10:45 Tour: Split group in two - Jon outside / Billy & Jack SPR
+11:15 Ben: Logistics, expectations, lead into brainstorming
+12:00 Hack
+18:30 Gather in conference room to report out
+18:45 Pizza, report out 
 
-Wednesday May 15 & Thursday May 16: 
- * Hands-on hackathon.
+Wednesday May 15
+10:00 Hands-on hackathon
+18:30 Dinner, report out
 
-Thursday May 16 evening / Friday May 17 morning: 
- * Participants depart. 
- * Optional (self-organized) hike in nearby Lassen National Park on Friday.
+Thursday May 16
+10:00 Hands-on hackathon
+18:30 Dinner, report out - participants optionally depart
+
+Friday May 17 morning: 
+Participants depart. 
+Optional (self-organized) hike in nearby Lassen National Park or Pacific Crest Trail
 
 Most participants will be working regular daytime hours during the hackathon; our goal is for you to be able to work whatever hours are most effective for you! Internet and office space will be available 24/7.
 
