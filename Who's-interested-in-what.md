@@ -18,7 +18,7 @@ Thanks to Derek Kozel for recording all this...
 * Tim O'Shea - VT, DeepSig - ML signal detection
 * Nathan West - DeepSig - gr-ata, SigMF
 * Dave MacMahon - UCB - Telescope support, filereader for ATA files
-* Daina Bouquin - Harvard astrophysics library - archiving digital artifacts, metadata
+* Daina Bouquin - Harvard-Smithsonian astrophysics library - archiving digital artifacts, metadata
 * Mike P - Cybersecurity - GR, throughput, GPU/CPU, space-based comms
 * Chris Kuethe - PyBombs, Packaging, satcom, distributed SDR
 * Nick Foster - HW, Distributed processing, data sharing
