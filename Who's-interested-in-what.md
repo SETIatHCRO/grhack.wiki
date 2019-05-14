@@ -7,6 +7,7 @@ Thanks to Derek Kozel for recording all this...
 * Karen Rucker - BS Texas, Antennas, @karendarling
 * Andrej Rode - MS EE KIT, GNU Radio core support
 * Philip Balister - GR 3.8 on embedded
+* Katie Frey - sigmf metadata, semantic enrichment
 * Tom Rondeau - DARPA - Distributed coherent RF sensing
 * Steve Croft - Public data UCB, outreach, data distribution, GNU Radio accessibility, Community Science
 * Martin Braun - National Instruments, GNU Radio - GR-ATA
@@ -17,7 +18,7 @@ Thanks to Derek Kozel for recording all this...
 * Tim O'Shea - VT, DeepSig - ML signal detection
 * Nathan West - DeepSig - gr-ata, SigMF
 * Dave MacMahon - UCB - Telescope support, filereader for ATA files
-* Daine Bokelen - Harvard astrophysics library - archiving digital artifacts, metadata
+* Daina Bouquin - Harvard astrophysics library - archiving digital artifacts, metadata
 * Mike P - Cybersecurity - GR, throughput, GPU/CPU, space-based comms
 * Chris Kuethe - PyBombs, Packaging, satcom, distributed SDR
 * Nick Foster - HW, Distributed processing, data sharing
