@@ -7,3 +7,6 @@ This is the place to be for information related to the 2019 GNU Radio Hackathon 
 * [[Project Ideas|ProjectIdeas]]
 
 * [[Requests for extra grocery supplies|Groceries]]
+
+* [[Who's interested in what| Who's-interested-in-what]]
+
