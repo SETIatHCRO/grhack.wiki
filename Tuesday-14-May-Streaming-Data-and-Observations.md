@@ -52,6 +52,19 @@ typedef struct _packetHeader
 ssh obs@tumulus
 
 ataephem <source name>
+
+  ataephem casa
+  java.lang.RuntimeException: Could not generate DH keypair
+  some unhandled exception - Invalid NORAD number: -1
+  AntUtil: Found casa at ra,dec = 23.39077778,58.80777778
+  Writing ephemeris to file casa.ephem.
+
+  ataephem xxx
+  java.lang.RuntimeException: Could not generate DH keypair
+  some unhandled exception - Invalid NORAD number: -1
+  The source, xxx, was not found or no tracks generated.
+
+
 atatrackephem <ant name> <source name>
 atagetazel <ant name>
 atasetazel <ant name> <az> el>
