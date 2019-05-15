@@ -61,3 +61,12 @@ atagetradec <ant name>
 atasetfocus <ant name> <freq in MHz>
 autoattenall.sh
 ```
+```
+atalistants -l
+1a 1b 1c 1d 1e 1f 1g 1h 1j 1k 
+2a 2b 2c 2d 2e 2f 2h 2g 2j 2k 2l 2m 
+3c 3d 3e 3f 3g 3h 3j 3l 
+4e 4f 4g 4h 4j 4k 4l 
+5b 5c 5e 5g 5h 
+```
+
