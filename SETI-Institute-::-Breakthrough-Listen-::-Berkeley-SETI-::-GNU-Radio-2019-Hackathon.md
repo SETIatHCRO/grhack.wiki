@@ -25,7 +25,8 @@ Tuesday May 14:
 
 Wednesday May 15
 * 10:00 Hands-on hackathon
-* 18:30 Dinner, report out
+* 17:30 Report out (Conference Room)
+* 18:30 Dinner (Dorm)
 
 Thursday May 16
 * 10:00 Hands-on hackathon
