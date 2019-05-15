@@ -1,7 +1,7 @@
 # Goal
 Utilize a multi-stage pipeline on raw IQ data in order to better filter, store less data, and hopefully find ET in the fire-hose of raw data.
 # Premise
-### Best Signal Differentiators
+### Best Signal Differentiators for ET
 #### Localization (Best)
 We are only interested in extra-terrestrial signals. Terrestrial interferers should be filtered out. This will only leave signals from satellites or martians or deep space origins.
 #### Doppler (Better)
