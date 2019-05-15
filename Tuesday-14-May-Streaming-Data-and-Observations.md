@@ -64,15 +64,84 @@ ataephem <source name>
   some unhandled exception - Invalid NORAD number: -1
   The source, xxx, was not found or no tracks generated.
 
-
 atatrackephem <ant name> <source name>
+
+  atatrackephem 1a,1b casa.ephem -w
+  ATTENTION: The ephemeris starts at 2019-05-15T06:59:57.869Z
+      with (Az/El) coordinates: (22.45, 16.56)
+  The antennas are prepositioning.
+  Pre-positioning antenna(s)...
+  The tracked object does not set during ephemeris period.
+  Sending trajectory to antenna(s)...
+  Waiting for antennas to acquire source...
+  Starting with: [ant1a, ant1b]
+  After dead removal: [ant1a, ant1b]
+  Ready for final tracking: [ant1a, ant1b]
+  Slowpoke ant1a current offsets: dAz = 13.493614, dEl = -0.012542725
+  Slowpoke ant1a current offsets: dAz = 4.68915, dEl = -6.313324E-4
+  Source acquired.
+
 atagetazel <ant name>
+
+  atagetazel 1a
+  ant1a  22.452  16.569
+
+  atagetazel 6f
+  ant6f: Antenna ant6f does not exist (!open && !known).
+
 atasetazel <ant name> <az> el>
-atasetskyfreq c <freq in MHz>
-atagetskyfreq c
+  
+ atasetazel 1a 22 19
+ You have new mail in /var/mail/obs
+
+atagetazel <ant name>
+
+  atagetazel 1a
+  ant1a  22.457  16.562
+
+  atagetazel 6f
+  ant6f: Antenna ant6f does not exist (!open && !known).
+
+atasetskyfreq <a or b or c or d> <freq in MHz>
+
+  atasetskyfreq c 2000
+
+  atasetskyfreq x 2000
+    lox: Invalid LO "x"
+
+atagetskyfreq <a or b or c or d>
+  
+  atagetskyfreq c
+  2000.0
+
+  atagetskyfreq x
+  Invalid LO "x"
+
 atagetradec <ant name>
+
+  atagetradec 1a
+  ant1a  20.078304088431512  61.10602072091836
+
+  atagetradec x
+  antx: Antenna antx does not exist (!open && !known).
+
 atasetfocus <ant name> <freq in MHz>
+
+  atasetfocus 1a 2000
+  (returns nothing)
+
+  atasetfocus 1a x
+  could not parse "x" into focus value
+  You have new mail in /var/mail/obs
+
+  atasetfocus x 4000
+  antx: No antenna or group with name antx.
+
 autoattenall.sh
+
+  autoattenall.sh
+  (no 
+  
 ```
 ```
 atalistants -l
