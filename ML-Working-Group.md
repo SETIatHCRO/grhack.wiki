@@ -18,7 +18,7 @@ Network to draw boxes around signals => frequency shifts => Filter  => Downsampl
 #### Stage 3 Terrestrial Classifier
 Classify signals as being from WITHIN THE SOLAR SYSTEM or EXTRASOLAR
 # Proposed Experiments
-For each of the following experiments, we plan on using 4 different antennas recorded on a X310 w/dual twinrx daughterboards.
+For each of the following 5 experiments, we plan on using 4 different antennas recorded on a X310 w/dual twinrx daughterboards.
 * All four pointed to:
   * Calibration
   * Satellite
