@@ -37,17 +37,17 @@ For each of the following 5 experiments, we plan on using 4 different antennas r
 |0|?|Cassiopia-A|
 |1|?|Pulsar XYZ|
 |2|?|DirecTV|
-|3|$H*\pi$|Random Star of Interest|
+|3|H*Pi?|Random Star of Interest|
 
-|Experiment #|Fc|Beams (0,1,2,3)|
-|---|---|---|
-|0|F0|(T0, T0, T0, T0)|
-|1|F1|(T1, T1, T1, T1)|
-|2|F2|(T2, T2, T2, T2)|
-|3|F3|(T3, T3, T3, T3)|
-|4|F0|(T0, T1, T2, T3)|
-|5|F1|(T0, T1, T2, T3)|
-|6|F2|(T0, T1, T2, T3)|
-|7|F3|(T0, T1, T2, T3)|
-|8|F0|(T0, T0, T1, T1)|
-|9|F1|(T0, T0, T1, T1)|
+|Experiment #|Fc|Beams (0,1,2,3)|Notes|
+|---|---|---|---|
+|0|F0|(T0, T0, T0, T0)||
+|1|F1|(T1, T1, T1, T1)||
+|2|F2|(T2, T2, T2, T2)||
+|3|F3|(T3, T3, T3, T3)||
+|4|F0|(T0, T1, T2, T3)||
+|5|F1|(T0, T1, T2, T3)||
+|6|F2|(T0, T1, T2, T3)||
+|7|F3|(T0, T1, T2, T3)||
+|8|F0|(T0, T0, T1, T1)|Bonus|
+|9|F1|(T0, T0, T1, T1)|Bonus|
