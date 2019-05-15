@@ -13,12 +13,13 @@
 ```
 A: 
 B: 
-C: Rotating demonstrator 
+C: Rotating demonstrator, 4-Channel Group 
 D: Dave's W3OH measurement, 6660 MHz
 ```
 ** Observing Plans **
 ```
 4-channel group:
+1g,2a,2b,3l  (C-Tuning)
 Pointing #1: CASA @ 1420
 Pointing #2: 3c84 @ 1420
 Pointing #3: GPS  @ 1575
