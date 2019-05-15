@@ -24,6 +24,8 @@ Time logs show that changing sources takes about 90 seconds. Changing sources *a
 
 **Beamformer Packet Data Format**
 
+Data are streamed in 4160 byte packets consisting of a 64 byte header (described below) and 4096 bytes of time-series payload, as 2048 complex time samples (8br+8bi). The packet rate is 51.2 kHz, for a total sample rate of 51.2 kHz * 2048 = 104.8576 MHz. Streaming data look like:
+
 <64 byte header><4096 bytes data><64 byte header><4096 bytes data><64 byte header><4096 bytes data>....
 
 **Beamformer Packet Header**
