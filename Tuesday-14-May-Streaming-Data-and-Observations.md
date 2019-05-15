@@ -140,7 +140,7 @@ atasetfocus <ant name> <freq in MHz>
 autoattenall.sh
 
   autoattenall.sh
-  (no 
+  (no output)
   
 ```
 ```
