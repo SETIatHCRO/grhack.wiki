@@ -2,7 +2,9 @@
 1. Requirements for Data
 2. How to serve data to public (sigmf-torrent)
 3. How do we process in real-time
-4. How to we design our ML solution (see below)
+4. How do we visualize for bipeds
+5. How to we design our ML solution (see below)
+
 # Goal
 Utilize a multi-stage pipeline on raw IQ data in order to better filter, store less data, and hopefully find ET in the fire-hose of raw data.
 # Premise
