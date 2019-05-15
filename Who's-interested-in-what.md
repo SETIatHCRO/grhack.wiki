@@ -20,7 +20,7 @@ Thanks to Derek Kozel for recording all this...
 * Dave MacMahon - UCB - Telescope support, filereader for ATA files
 * Daina Bouquin - Harvard-Smithsonian astrophysics library - archiving digital artifacts, metadata
 * Mike P - Cybersecurity - GR, throughput, GPU/CPU, space-based comms
-* Chris Kuethe - PyBombs, Packaging, satcom, distributed SDR
+* Chris Kuethe - PyBombs, Packaging, satcom, distributed SDR, @kj6gve
 * Nick Foster - HW, Distributed processing, data sharing
 * David Saroff - Astrophysics - Lighting Detector, signal cleaning, ML
 * Annamaria - UCentral Florida - Social Sciences, simulated bio/techno signatures
