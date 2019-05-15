@@ -24,4 +24,26 @@ Time logs show that changing sources takes about 90 seconds. Changing sources *a
 |   XX:40   |   W3OH          |     1400 MHz    |
 |   XX:50   |   W3OH          |     6660 MHz    |
 
+**Beamformer Packet Data Format**
+
+**Beamformer Packet Header**
+
+typedef struct _packetHeader
+{
+        uint8_t group, version, bitsPerSample, binaryPoint;
+        uint32_t order;
+        uint8_t type, streams, polCode, hdrLen;
+        uint32_t src;
+        uint32_t chan;
+        uint32_t seq;
+        double freq;
+        double sampleRate;
+        float usableFraction;
+        float reserved;
+        uint64_t absTime;
+        uint32_t flags;
+        uint32_t len;
+}PacketHeader;
+
+
 
