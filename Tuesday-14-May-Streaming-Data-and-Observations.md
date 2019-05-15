@@ -26,6 +26,8 @@ Time logs show that changing sources takes about 90 seconds. Changing sources *a
 
 **Beamformer Packet Data Format**
 
+<64 byte header><4096 bytes data><64 byte header><4096 bytes data><64 byte header><4096 bytes data>....
+
 **Beamformer Packet Header**
 
 typedef struct _packetHeader
