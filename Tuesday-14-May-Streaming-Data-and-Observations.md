@@ -10,8 +10,6 @@
 ## Antenna 1A - (sma) on Tuning C ##
 
 
-
-
 **Observing Cycles every hour**
 Time logs show that changing sources takes about 90 seconds. Changing sources *and* tuning takes about 150 seconds, e.g., data for 0329+54 are good at about XX:12:30.
 
@@ -29,7 +27,7 @@ Time logs show that changing sources takes about 90 seconds. Changing sources *a
 <64 byte header><4096 bytes data><64 byte header><4096 bytes data><64 byte header><4096 bytes data>....
 
 **Beamformer Packet Header**
-
+<code>
 typedef struct _packetHeader
 {
         uint8_t group, version, bitsPerSample, binaryPoint;
@@ -46,6 +44,6 @@ typedef struct _packetHeader
         uint32_t flags;
         uint32_t len;
 }PacketHeader;
-
+</code>
 
 
