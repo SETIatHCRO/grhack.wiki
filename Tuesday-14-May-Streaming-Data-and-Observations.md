@@ -47,5 +47,17 @@ typedef struct _packetHeader
         uint32_t len;
 }PacketHeader;
 ```
+**Proposed commands for GNU Radio control block**
+```
+ssh obs@tumulus
 
-
+ataephem <source name>
+atatrackephem <ant name> <source name>
+atagetazel <ant name>
+atasetazel <ant name> <az> el>
+atasetskyfreq c <freq in MHz>
+atagetskyfreq c
+atagetradec <ant name>
+atasetfocus <ant name> <freq in MHz>
+autoattenall.sh
+```
