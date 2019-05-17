@@ -148,7 +148,27 @@ typedef struct _packetHeader
 
 [uint32] seq
 
-[double] freq
+[double] freq        Sky Frequency "SF"
+        # SONATA Definition (WCB April 16 2010)
+        # Name:        frequency
+        # Size bytes:  8
+        # Data type:   double
+        # Values:      0 -> max double
+        # Default:     0
+        # Note:        Field meaning depends on context, e.g.,
+        #                  beamformer packets: sky freq in MHz
+        #                  channelizer: center freq in MHz
+        # NOTES: This register holds two fields, which represent the low word
+        # and high word of a double.  The first register holds the low word,
+        # and the second register holds the high word.  Note the following demo
+        # code illustrates how to separate a double precision number into the
+        # appropriate high and low words.  Also note that this separation must
+        # happen outside of the context of the register holder, as split doubles
+        # are not a supported data type.
+        # ==/ Demo Code /==
+        # fsky_high = [fsky].pack("G")[0..3]
+        # fsky_low =  [fsky].pack("G")[4..7]
+        # ==/ End Demo Code /==
 
 [double] sampleRate   Sampling Rate "SR"
         # SONATA Definition (WCB April 16 2010)
@@ -180,13 +200,26 @@ typedef struct _packetHeader
 [uint64] absTime
 
 [uint32] flags
+        # SONATA Definition (March 22, 2010)
+        # Name:        Status flags
+        # Size bytes:  4
+        # Data type:   bit flags
+        # Values:      Bit 0: (1 = good data, 0 = bad)
+        #              Other bits: TBD
+        # Default:     0x0001
 
 [uint32] len
+        # SONATA Definition (March 22, 2010)
+        # Name:        data length (samples)
+        # Size bytes:  4
+        # Data type:   unsigned int
+        # Values:      0 -> max unsigned int
+        # Default:     Beamformer: 2048
+        #              Channelizer: 1024
+        # Notes:       If packet type is complex, total payload size in
+        #              bytes = [data length in samples] * ([bits per sample]/8) * 2
+        #              E.g., 1024 complex samples * (16 bitspersample/8) * 2 = 4096 bytes
 
-        uint64_t absTime;
-        uint32_t flags;
-        uint32_t len;
-}PacketHeader;
 ```
 **Proposed commands for GNU Radio control block**
 ```
