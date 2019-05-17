@@ -146,7 +146,15 @@ typedef struct _packetHeader
         # Values:      0 - 255
         # Default:     0
 
-[uint32] seq
+[uint32] seq     sequence number "SN"
+        # SONATA Definition (March 22, 2010)
+        # Generated internally by FPGA
+        # Name:        sequence number
+        # Size bytes:  4
+        # Data type:   unsigned int
+        # Values:      0 - max(uint32)
+        # Default:     0, at startup
+        # Notes:       Sequence number begins at 0. At 51,200 Hz packet rate, rolls over every 23.3 hours
 
 [double] freq        Sky Frequency "SF"
         # SONATA Definition (WCB April 16 2010)
@@ -202,9 +210,17 @@ typedef struct _packetHeader
         # Notes:       Based on the accuracy of the fractional delay filters
 
 [single float] reserved
-
+        # Reserved
 
 [uint64] absTime
+        # SONATA Definition (March 22, 2010)
+        # Generated internally by FPGA
+        # Name:        absolute packet time
+        # Size bytes:  8
+        # Data type:   unsigned int
+        # Values:      0 - max(uint64)
+        # Default:     0, at startup, then synced to system time
+        # Notes:       Consists of 32 bit whole seconds and 32 bit fractional seconds
 
 [uint32] flags
         # SONATA Definition (March 22, 2010)
