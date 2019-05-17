@@ -47,6 +47,9 @@ typedef struct _packetHeader
         uint32_t len;
 }PacketHeader;
 ```
+**Detail on Packet Header**
+```
+```
 **Proposed commands for GNU Radio control block**
 ```
 ssh obs@tumulus
