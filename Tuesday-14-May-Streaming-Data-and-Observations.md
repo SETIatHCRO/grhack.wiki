@@ -122,23 +122,66 @@ typedef struct _packetHeader
         # Default:     2
 
 [uint8] hdrLen
+        # SONATA Definition (WCB April 16 2010)
+        # Name:        header length (samples)
+        # Size bytes:  1
+        # Data type:   unsigned int
+        # Values:      0 -> 255
+        # Default:     Version 1.7 Packet Header: 64
+        # Notes:       Indicates the length of the header
 
-[uint32] src
+[uint32] src      data source "DS"
+        # SONATA Definition (March 22, 2010)
+        # Name:        data source
+        # Size bytes:  4
+        # Data type:   unsigned int (used as enum)
+        # Values:      0 = beamformer, 1 = channelizer, other values TBD
+        # Default:     0
 
-[uint32] chan
+[uint32] chan    Channel Number "CN"
+        # SONATA Definition (March 22, 2010)
+        # Name:        channel number
+        # Size bytes:  4
+        # Data type:   unsigned int
+        # Values:      0 - 255
+        # Default:     0
 
 [uint32] seq
 
 [double] freq
 
-[double] sampleRate
+[double] sampleRate   Sampling Rate "SR"
+        # SONATA Definition (WCB April 16 2010)
+        # Name:        Sampling Rate
+        # Size bytes:  8
+        # Data type:   double
+        # Values:      0 -> max double
+        # Default:     0
+        # Note:        Field meaning depends on context, e.g.,
+        #                  beamformer packets: sky freq in MHz
+        #                  channelizer: center freq in MHz
+        # NOTES: This register holds two fields, which represent the low word
+        # and high word of a double.  The first register holds the low word,
+        # and the second register holds the high word.  Note the following demo
+        # code illustrates how to separate a double precision number into the
+        # appropriate high and low words.  Also note that this separation must
+        # happen outside of the context of the register holder, as split doubles
+        # are not a supported data type.
+        # ==/ Demo Code /==
+        # fsky_high = [fsky].pack("G")[0..3]
+        # fsky_low =  [fsky].pack("G")[4..7]
+        # ==/ End Demo Code /==
 
 [single float] usableFraction
 
 [single float] reserved
 
 
+[uint64] absTime
 
+[uint32] flags
+
+[uint32] len
 
         uint64_t absTime;
         uint32_t flags;
