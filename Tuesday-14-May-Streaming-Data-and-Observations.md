@@ -48,6 +48,7 @@ typedef struct _packetHeader
 }PacketHeader;
 ```
 **Detail on Packet Header**
+```
 [uint8] group   Packet Group "PTG"
         # SONATA Definition (March 22, 2010)
         # Name:        packet group (ATA,Casper,...)
@@ -93,7 +94,6 @@ typedef struct _packetHeader
         uint32_t flags;
         uint32_t len;
 }PacketHeader;
-```
 ```
 **Proposed commands for GNU Radio control block**
 ```
