@@ -193,6 +193,13 @@ typedef struct _packetHeader
         # ==/ End Demo Code /==
 
 [single float] usableFraction
+        # SONATA Definition (WCB April 16 2010)
+        # Name:        Usable bandwidth
+        # Size bytes:  4
+        # Data type:   Float
+        # Values:      0 -> 1
+        # Default:     Version 1.7 Packet Header: 0.6875
+        # Notes:       Based on the accuracy of the fractional delay filters
 
 [single float] reserved
 
