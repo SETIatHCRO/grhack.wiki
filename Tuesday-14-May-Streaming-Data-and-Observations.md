@@ -76,20 +76,70 @@ typedef struct _packetHeader
         # Note:        For complex values, this refers to only 1/2 of the sample.
         #              E.g., a "16 bit complex sample" occupies 32 bits of space.
 
-[uint8] binaryPoint
+[uint8] binaryPoint    Binary Point Position "BPP"
+        # SONATA Definition (March 22, 2010)
+        # Name:        binary point position
+        # Size bytes:  1
+        # Data type:   unsigned int
+        # Values:      0 -> 255
+        # Default:     0
+
+[uint32] order     Endian Magic Number "EMN"
+        # SONATA Definition (March 22, 2010)
+        # Name:        endian magic number
+        # Size bytes:  4
+        # Data type:   unsigned int
+        # Values:      0xaabbccdd
+        # Default:     same
+        # NOTES:
+        # This holds the endian magic number header value
+
+[uint8] type       Packet Type "PT"
+        # SONATA Definition (March 22, 2010)
+        # Name:        packet type (payload data type)
+        # Size bytes:  1
+        # Data type:   bit mask
+        # Values:      Bit 0: (0=integer / 1=float)
+        #              Bit 1: (0=unsigned / 1=signed)
+        #              Bit 2: (0=real / 1=complex)
+        #              Other fields TBD.
+        # Default:     0x06 (integer, signed, complex)
+
+[uint8] streams     Number of Streams "NS"
+        # SONATA Definition (March 22, 2010)
+        # Name:        number of streams
+        # Size bytes:  1
+        # Data type:   unsigned int
+        # Values:      1 -> 255
+        # Default:     1
+
+[uint8] polCode    Polarization Code "PC"
+       # SONATA Definition (March 22, 2010)
+        # Name:        polarization code
+        # Size bytes:  1
+        # Data type:   unsigned int (used as enum)
+        # Values:      0 = LCIRC, 1 = RCIRC, 2 = XLINEAR, 3 = YLINEAR
+        # Default:     2
+
+[uint8] hdrLen
+
+[uint32] src
+
+[uint32] chan
+
+[uint32] seq
+
+[double] freq
+
+[double] sampleRate
+
+[single float] usableFraction
+
+[single float] reserved
 
 
 
-        uint8_t  bitsPerSample, binaryPoint;
-        uint32_t order;
-        uint8_t type, streams, polCode, hdrLen;
-        uint32_t src;
-        uint32_t chan;
-        uint32_t seq;
-        double freq;
-        double sampleRate;
-        float usableFraction;
-        float reserved;
+
         uint64_t absTime;
         uint32_t flags;
         uint32_t len;
