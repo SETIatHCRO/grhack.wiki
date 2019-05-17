@@ -48,6 +48,51 @@ typedef struct _packetHeader
 }PacketHeader;
 ```
 **Detail on Packet Header**
+[uint8] group   Packet Group "PTG"
+        # SONATA Definition (March 22, 2010)
+        # Name:        packet group (ATA,Casper,...)
+        # Size bytes:  1
+        # Data type:   unsigned int (used as enum)
+        # Values:      0 -> 255 (0 = ATA/Sonata)
+        # Default:     0
+
+[uint8] version  Packet Version "PTV"
+        # SONATA Definition (March 22, 2010)
+        # Name:        packet version
+        # Size bytes:  1
+        # Data type:   unsigned int
+        # Values:      0 -> 255  (0 = first version)
+        # Default:     0
+        # Note:        Incremented by 1 for each header change
+
+[uint8] bitsPerSample "BPS"
+        # SONATA Definition (March 22, 2010)
+        # Name:        bits per sample
+        # Size bytes:  1
+        # Data type:   unsigned int
+        # Values:      8 or 16
+        # Default:     8
+        # Note:        For complex values, this refers to only 1/2 of the sample.
+        #              E.g., a "16 bit complex sample" occupies 32 bits of space.
+
+[uint8] binaryPoint
+
+
+
+        uint8_t  bitsPerSample, binaryPoint;
+        uint32_t order;
+        uint8_t type, streams, polCode, hdrLen;
+        uint32_t src;
+        uint32_t chan;
+        uint32_t seq;
+        double freq;
+        double sampleRate;
+        float usableFraction;
+        float reserved;
+        uint64_t absTime;
+        uint32_t flags;
+        uint32_t len;
+}PacketHeader;
 ```
 ```
 **Proposed commands for GNU Radio control block**
