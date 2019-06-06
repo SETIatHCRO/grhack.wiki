@@ -27,25 +27,29 @@ We expect [technosignatures](https://en.wikipedia.org/wiki/Technosignature) from
 #### "Narrow" Bandwidth (Good)
 Filter out any large bandwidth signals
 
-# Proposed Experiments
-For each of the following 5 experiments, we plan on using 4 different antennas recorded on a X310 w/dual twinrx daughterboards. Data will be stored in sigmf and served via torrent.
 
-|Target # | Frequency | Description|
+# Experiments
+We performed 6 experiments using 4 different antennas: 1g, 2a, 2b, 3L 
+* All with Y polarization
+* Recorded on a X310 w/dual twinrx daughterboards. 
+* Run using IF frequency of 629.1456MHz. 
+* Radios tuned to 620MHz when collecting data. 
+* Syncing to 10MHz clock. 
+
+Data will be stored in sigmf format and can be found: xxx
+
+|Target # | Frequency (MHz)| Description|
 |---|---|---|
-|0|?|Cassiopia-A|
-|1|?|Pulsar XYZ|
-|2|?|DirecTV|
-|3|H*Pi?|Random Star of Interest|
+|0a,0b|1420,1575|Cassiopia-A|
+|1a,1b|1420,1575|3c84 - Radio Galaxy|
+|2a,2b|1420,1575|GPS|
+|3a,3b|1420,1575|Celestial North|
 
-|Experiment #|Fc|Beams (0,1,2,3)|Notes|
-|---|---|---|---|
-|0|F0|(T0, T0, T0, T0)||
-|1|F1|(T1, T1, T1, T1)||
-|2|F2|(T2, T2, T2, T2)||
-|3|F3|(T3, T3, T3, T3)||
-|4|F0|(T0, T1, T2, T3)||
-|5|F1|(T0, T1, T2, T3)||
-|6|F2|(T0, T1, T2, T3)||
-|7|F3|(T0, T1, T2, T3)||
-|8|F0|(T0, T0, T1, T1)|Bonus|
-|9|F1|(T0, T0, T1, T1)|Bonus|
+|Experiment #|Beams (0,1,2,3)|
+|---|---|
+|0|(T0a, T0a, T0a, T0a)|
+|1|(T1a, T1a, T1a, T1a)|
+|2|(T2b, T2b, T2b, T2b)|
+|3|(T3a, T3a, T3a, T3a)|
+|4|(T0a, T1a, T2a, T3a)|
+|5|(T0b, T1b, T2b, T3b)|
