@@ -38,12 +38,12 @@ We performed 6 experiments using 4 different antennas: 1g, 2a, 2b, 3L
 
 Data will be stored in sigmf format and can be found: xxx
 
-|Target # | Frequency (MHz)| Description| Notes |
-|---|---|---|---|
-|0a,0b|1420,1575|Cassiopia-A||
-|1a,1b|1420,1575|3c84 - Radio Galaxy||
-|2a,2b|1420,1575|GPS|Telescopes were tracking GPS satellite|
-|3a,3b|1420,1575|Celestial North||
+|Target # | Frequency (MHz)| Description|
+|---|---|---|
+|0a,0b|1420,1575|Cassiopia-A|
+|1a,1b|1420,1575|3c84 - Radio Galaxy|
+|2a,2b|1420,1575|Tracked GPS satellite|
+|3a,3b|1420,1575|Celestial North|
 
 |Experiment #|Beams (0,1,2,3)|
 |---|---|
