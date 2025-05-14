@@ -2,7 +2,7 @@
 
 This is the place to be for information related to the 2019 GNU Radio Hackathon at the Allen Telescope Array.  If what you seek is not here, feel free to add it!
 
-* [[GNU Radio Hackathon Program and Practical Details|[SETI-Institute-::-Breakthrough-Listen-::-ARDC-::-GNU-Radio-2025-Hackathon]]
+* [[GNU Radio Hackathon Program and Practical Details|SETI-Institute-::-Breakthrough-Listen-::-ARDC-::-GNU-Radio-2025-Hackathon]]
 
 * [[Project Ideas|ProjectIdeas]]
 
