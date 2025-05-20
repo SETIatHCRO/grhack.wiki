@@ -14,6 +14,7 @@ Monday May 19
  * 6:30pm: Depart HCRO for dinner in Burney
 
 Tuesday May 20
+* 8:15am optional breakfast pastries, fruit, etc in motel parking lot
 * 9:00am Breakfast pastries and coffee provided at HCRO
 * 9:30am Lecture and introduction to HCRO and the ATA
 * 10:30am Hackathon brainstorming and group assignments
