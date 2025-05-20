@@ -12,6 +12,8 @@ Monday May 19
  * Afternoon - Arrive at Hat Creek Radio Observatory (any time after 3pm). Drive through the main site gate and down to the end of the road to the main building near the array itself 
  * 5pm: Tour of ATA antennas, signal processing room, and GNU Radio backend
  * 6:30pm: Depart HCRO for dinner in Burney
+ * 7:00pm Dinner at Gepetto's, Burney
+
 
 Tuesday May 20
 * 8:15am optional breakfast pastries, fruit, etc in motel parking lot
@@ -21,6 +23,7 @@ Tuesday May 20
 * 12:00pm Lunch available
 * 5:30pm Gather in conference room to report out
 * 6:30pm Depart site for dinner in Burney
+* 7:00pm Dinner at Dragon Palace, Burney
 
 Wednesday May 21
 * 8:15am optional breakfast pastries, fruit, etc in motel parking lot
@@ -28,7 +31,7 @@ Wednesday May 21
 * 9:30am Brainstorming for Day Two
 * 12:00pm Lunch available / optional Zoom talk on "Accelerating multi-backend capability development on the Allen Telescope Array" by Sofia Sheikh and Luigi Cruz ( https://us02web.zoom.us/j/85018366821?pwd=wfnmcE00pDABa6xD8bX7PsmVceLj8L.1 )
 * 5:30pm Gather in conference room to report out
-* 6:30pm Depart site
+* 6:30pm Depart site for dinner in Burney
 * 7:00pm Dinner, Outback Steakhouse, Burney
 
 Thursday May 22
