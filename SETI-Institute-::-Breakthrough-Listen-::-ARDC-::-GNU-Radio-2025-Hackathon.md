@@ -23,11 +23,13 @@ Tuesday May 20
 * 6:30pm Depart site for dinner in Burney
 
 Wednesday May 21
+* 8:15am optional breakfast pastries, fruit, etc in motel parking lot
 * 9:00am Breakfast pastries and coffee provided at HCRO
 * 9:30am Brainstorming for Day Two
 * 12:00pm Lunch available / optional Zoom talk on "Accelerating multi-backend capability development on the Allen Telescope Array" by Sofia Sheikh and Luigi Cruz ( https://us02web.zoom.us/j/85018366821?pwd=wfnmcE00pDABa6xD8bX7PsmVceLj8L.1 )
 * 5:30pm Gather in conference room to report out
-* 6:30pm Depart site for dinner in Burney
+* 6:30pm Depart site
+* 7:00pm Dinner, Outback Steakhouse, Burney
 
 Thursday May 22
 * Depart
